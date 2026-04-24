@@ -1,0 +1,18 @@
+﻿src/App.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/context/AuthContext.tsx(3,10): error TS1484: 'User' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AuthContext.tsx(3,16): error TS1484: 'Session' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AuthContext.tsx(52,21): error TS6133: 'error' is declared but its value is never read.
+src/lib/gemini.ts(31,40): error TS6133: 'photoBase64' is declared but its value is never read.
+src/lib/gemini.ts(37,40): error TS6133: 'data' is declared but its value is never read.
+src/pages/Log.tsx(2,20): error TS1484: 'FoodLog' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Onboarding.tsx(3,20): error TS1484: 'Condition' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Onboarding.tsx(3,31): error TS1484: 'CookingSkill' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Onboarding.tsx(5,70): error TS6133: 'ChevronsUp' is declared but its value is never read.
+src/pages/Plan.tsx(6,33): error TS6133: 'Bell' is declared but its value is never read.
+src/pages/Plan.tsx(7,1): error TS6133: 'clsx' is declared but its value is never read.
+src/pages/Profile.tsx(5,55): error TS6133: 'ShieldAlert' is declared but its value is never read.
+src/pages/Profile.tsx(6,1): error TS6133: 'clsx' is declared but its value is never read.
+src/pages/Trends.tsx(78,97): error TS2322: Type '{ tick: { fontSize: number; fill: string; }; axisLine: false; tickLine: false; w: number; }' is not assignable to type 'IntrinsicAttributes & Omit<PresentationAttributesAdaptChildEvent<TickItem, SVGTextElement>, "ref" | "scale"> & YAxisProps<...>'.
+  Property 'w' does not exist on type 'IntrinsicAttributes & Omit<PresentationAttributesAdaptChildEvent<TickItem, SVGTextElement>, "ref" | "scale"> & YAxisProps<...>'.
+src/pages/Trends.tsx(101,97): error TS2322: Type '{ tick: { fontSize: number; fill: string; }; axisLine: false; tickLine: false; w: number; }' is not assignable to type 'IntrinsicAttributes & Omit<PresentationAttributesAdaptChildEvent<TickItem, SVGTextElement>, "ref" | "scale"> & YAxisProps<...>'.
+  Property 'w' does not exist on type 'IntrinsicAttributes & Omit<PresentationAttributesAdaptChildEvent<TickItem, SVGTextElement>, "ref" | "scale"> & YAxisProps<...>'.
